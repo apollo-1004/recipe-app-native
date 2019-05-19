@@ -1,2 +1,3 @@
 2019-05-16 10:16:27 +0000 - Updated dependencies to latest versions
 2019-05-16 13:17:13 +0000 - Fixed broken integration tests
+2019-05-19 10:00:51 +0000 - Added unit tests for authentication module
