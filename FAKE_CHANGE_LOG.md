@@ -2,3 +2,4 @@
 2019-05-16 13:17:13 +0000 - Fixed broken integration tests
 2019-05-19 10:00:51 +0000 - Added unit tests for authentication module
 2019-05-19 18:43:26 +0000 - Updated error messages for clarity
+2019-05-19 12:39:12 +0000 - Fixed XSS vulnerability
