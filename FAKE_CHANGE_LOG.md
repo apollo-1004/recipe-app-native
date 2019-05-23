@@ -4,3 +4,4 @@
 2019-05-19 18:43:26 +0000 - Updated error messages for clarity
 2019-05-19 12:39:12 +0000 - Fixed XSS vulnerability
 2019-05-19 18:28:55 +0000 - Fixed broken integration tests
+2019-05-23 17:23:45 +0000 - Updated configuration settings
