@@ -7,3 +7,4 @@
 2019-05-23 17:23:45 +0000 - Updated configuration settings
 2019-05-23 19:43:04 +0000 - Added error handling for edge case
 2019-05-23 14:05:41 +0000 - Updated configuration settings
+2019-05-23 14:43:11 +0000 - Refactored JavaScript code for better modularity
