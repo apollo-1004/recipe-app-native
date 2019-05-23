@@ -5,3 +5,4 @@
 2019-05-19 12:39:12 +0000 - Fixed XSS vulnerability
 2019-05-19 18:28:55 +0000 - Fixed broken integration tests
 2019-05-23 17:23:45 +0000 - Updated configuration settings
+2019-05-23 19:43:04 +0000 - Added error handling for edge case
