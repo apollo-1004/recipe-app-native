@@ -8,3 +8,4 @@
 2019-05-23 19:43:04 +0000 - Added error handling for edge case
 2019-05-23 14:05:41 +0000 - Updated configuration settings
 2019-05-23 14:43:11 +0000 - Refactored JavaScript code for better modularity
+2019-05-25 15:30:41 +0000 - Implemented client-side pagination
