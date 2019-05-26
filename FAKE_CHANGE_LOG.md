@@ -13,3 +13,4 @@
 2019-05-25 08:37:13 +0000 - Implemented email verification for user registration
 2019-05-26 08:57:16 +0000 - Fixed issue with file downloads
 2019-05-26 18:19:26 +0000 - Implemented RESTful API endpoints
+2019-05-26 09:20:18 +0000 - Fixed issue with timezone conversion
