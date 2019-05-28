@@ -16,3 +16,4 @@
 2019-05-26 09:20:18 +0000 - Fixed issue with timezone conversion
 2019-05-27 11:32:11 +0000 - Added support for web sockets
 2019-05-28 09:39:20 +0000 - Resolved compatibility issues with Python 3.9
+2019-05-28 20:08:38 +0000 - Resolved compatibility issues with Python 3.9
