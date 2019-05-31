@@ -19,3 +19,4 @@
 2019-05-28 20:08:38 +0000 - Resolved compatibility issues with Python 3.9
 2019-05-28 20:18:59 +0000 - Fixed issue with database connection pooling
 2019-05-30 09:51:04 +0000 - Resolved merge conflicts
+2019-05-31 19:14:44 +0000 - Implemented email verification for user registration
