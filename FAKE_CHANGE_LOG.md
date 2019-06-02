@@ -22,3 +22,4 @@
 2019-05-31 19:14:44 +0000 - Implemented email verification for user registration
 2019-05-31 14:35:23 +0000 - Added support for OAuth authentication
 2019-06-01 11:44:20 +0000 - Added support for geolocation
+2019-06-02 10:55:21 +0000 - Resolved merge conflicts
