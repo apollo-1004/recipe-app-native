@@ -25,3 +25,4 @@
 2019-06-02 10:55:21 +0000 - Resolved merge conflicts
 2019-06-02 12:59:48 +0000 - Added support for dark mode
 2019-06-02 16:27:51 +0000 - Added support for user avatars
+2019-06-02 10:06:21 +0000 - Removed deprecated code
