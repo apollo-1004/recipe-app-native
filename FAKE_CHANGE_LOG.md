@@ -26,3 +26,4 @@
 2019-06-02 12:59:48 +0000 - Added support for dark mode
 2019-06-02 16:27:51 +0000 - Added support for user avatars
 2019-06-02 10:06:21 +0000 - Removed deprecated code
+2019-06-05 10:48:17 +0000 - Implemented role-based access control
