@@ -30,3 +30,4 @@
 2019-06-05 10:36:06 +0000 - Implemented client-side validation for forms
 2019-06-05 15:27:34 +0000 - Updated documentation with examples
 2019-06-05 18:36:06 +0000 - Fixed broken links in documentation
+2019-06-06 20:52:55 +0000 - Added unit tests for authentication module
