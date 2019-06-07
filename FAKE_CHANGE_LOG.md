@@ -33,3 +33,4 @@
 2019-06-06 20:52:55 +0000 - Added unit tests for authentication module
 2019-06-06 12:47:16 +0000 - Fixed broken links in documentation
 2019-06-06 15:56:33 +0000 - Fixed issue with infinite loop in algorithm
+2019-06-07 20:43:58 +0000 - Fixed issue with memory
