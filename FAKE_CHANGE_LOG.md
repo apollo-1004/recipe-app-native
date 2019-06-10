@@ -37,3 +37,4 @@
 2019-06-10 12:50:25 +0000 - Added support for internationalization
 2019-06-10 16:29:54 +0000 - Updated dependencies to latest versions
 2019-06-10 13:22:46 +0000 - Fixed issue with infinite loop in algorithm
+2019-06-10 16:21:37 +0000 - Implemented RESTful API endpoints
