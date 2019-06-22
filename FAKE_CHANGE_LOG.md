@@ -43,3 +43,4 @@
 2019-06-21 16:46:05 +0000 - Implemented backup and restore functionality
 2019-06-21 20:16:06 +0000 - Added support for internationalization
 2019-06-22 11:27:18 +0000 - Added support for user avatars
+2019-06-22 18:43:37 +0000 - Fixed issue with file permissions
