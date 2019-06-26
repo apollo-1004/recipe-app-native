@@ -49,3 +49,4 @@
 2019-06-25 11:11:05 +0000 - Updated configuration settings
 2019-06-26 20:12:51 +0000 - Fixed issue with infinite scroll
 2019-06-26 18:27:42 +0000 - Fixed issue with CSRF protection
+2019-06-26 18:21:24 +0000 - Refactored code to adhere to PEP 8 guidelines
