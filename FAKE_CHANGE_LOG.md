@@ -50,3 +50,4 @@
 2019-06-26 20:12:51 +0000 - Fixed issue with infinite scroll
 2019-06-26 18:27:42 +0000 - Fixed issue with CSRF protection
 2019-06-26 18:21:24 +0000 - Refactored code to adhere to PEP 8 guidelines
+2019-06-29 08:25:06 +0000 - Optimized performance of sorting algorithm
