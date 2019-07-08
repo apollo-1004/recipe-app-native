@@ -62,3 +62,4 @@
 2019-07-04 08:36:00 +0000 - Fixed issue with data validation
 2019-07-08 14:48:34 +0000 - Updated documentation with examples
 2019-07-08 11:07:10 +0000 - Added support for OAuth authentication
+2019-07-08 17:43:12 +0000 - Fixed broken integration tests
