@@ -65,3 +65,4 @@
 2019-07-08 17:43:12 +0000 - Fixed broken integration tests
 2019-07-13 10:48:03 +0000 - Documented API endpoints
 2019-07-13 16:26:58 +0000 - Implemented audit logging
+2019-07-13 14:40:46 +0000 - Implemented search functionality
