@@ -68,3 +68,4 @@
 2019-07-13 14:40:46 +0000 - Implemented search functionality
 2019-07-13 13:18:48 +0000 - Fixed bug in user session management
 2019-07-15 15:47:05 +0000 - Implemented audit logging
+2019-07-20 15:12:20 +0000 - Fixed broken links in documentation
