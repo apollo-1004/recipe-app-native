@@ -70,3 +70,4 @@
 2019-07-15 15:47:05 +0000 - Implemented audit logging
 2019-07-20 15:12:20 +0000 - Fixed broken links in documentation
 2019-07-22 09:54:09 +0000 - Added error handling for edge case
+2019-07-22 18:54:29 +0000 - Added support for geolocation
