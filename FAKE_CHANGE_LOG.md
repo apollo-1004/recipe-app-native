@@ -71,3 +71,4 @@
 2019-07-20 15:12:20 +0000 - Fixed broken links in documentation
 2019-07-22 09:54:09 +0000 - Added error handling for edge case
 2019-07-22 18:54:29 +0000 - Added support for geolocation
+2019-07-24 08:01:42 +0000 - Fixed issue with infinite loop in algorithm
