@@ -74,3 +74,4 @@
 2019-07-24 08:01:42 +0000 - Fixed issue with infinite loop in algorithm
 2019-07-24 11:16:18 +0000 - Added support for user avatars
 2019-07-29 08:01:52 +0000 - Fixed issue with file downloads
+2019-07-29 13:42:12 +0000 - Implemented search functionality
