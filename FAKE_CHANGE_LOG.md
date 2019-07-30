@@ -78,3 +78,4 @@
 2019-07-30 14:16:34 +0000 - Added support for internationalization
 2019-07-30 10:58:30 +0000 - Added error handling for edge case
 2019-07-30 09:11:16 +0000 - Implemented search functionality
+2019-07-30 08:08:22 +0000 - Fixed memory leak issue
